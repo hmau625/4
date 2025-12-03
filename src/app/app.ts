@@ -1,12 +1,12 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { BarraInterracion } from './barra-interracion/barra-interracion';
+import { BarraNavegacion } from './barra-navegacion/barra-navegacion';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
+  standalone: true,
+  imports: [RouterOutlet, BarraInterracion, BarraNavegacion],
+  templateUrl: './app.html'
 })
-export class App {
-  protected readonly title = signal('Componentes-hermanos');
-}
+export class AppComponent {}

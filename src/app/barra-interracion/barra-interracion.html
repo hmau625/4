@@ -1,0 +1,25 @@
+<div class="barra-top">
+  <img class="logo" 
+       src="https://lostramites.com.co/wp-content/uploads/logo-sena-fondo-naranja.jpg" 
+       alt="Logo" />
+
+  <div class="botones">
+    <button 
+      (click)="activarMenuA()" 
+      [class.activo]="menuActual === 'A'">
+      Menu A
+    </button>
+
+    <button 
+      (click)="activarMenuB()" 
+      [class.activo]="menuActual === 'B'">
+      Menu B
+    </button>
+
+    <button 
+      (click)="activarMenuC()" 
+      [class.activo]="menuActual === 'C'">
+      Menu C
+    </button>
+  </div>
+</div>
